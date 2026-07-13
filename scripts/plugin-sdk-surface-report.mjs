@@ -208,7 +208,8 @@ export function readPluginSdkSurfaceBudgets(env = process.env) {
     // The focused text utility HTML decoder adds one public function.
     publicExports: readPluginSdkSurfaceBudgetEnv(
       "OPENCLAW_PLUGIN_SDK_MAX_PUBLIC_EXPORTS",
-      10675,
+      // +3: registerMcpServerConnectionResolver context/result/resolver types (#106229).
+      10678,
       env,
     ),
     publicFunctionExports: readPluginSdkSurfaceBudgetEnv(
