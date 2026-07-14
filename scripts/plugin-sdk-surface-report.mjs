@@ -209,12 +209,14 @@ export function readPluginSdkSurfaceBudgets(env = process.env) {
     publicExports: readPluginSdkSurfaceBudgetEnv(
       "OPENCLAW_PLUGIN_SDK_MAX_PUBLIC_EXPORTS",
       // +3: registerMcpServerConnectionResolver context/result/resolver types (#106229).
-      10678,
+      // +2: materializeRequesterScopedMcpToolsForHarnessRun (agent-harness-runtime + compat mirror).
+      10680,
       env,
     ),
     publicFunctionExports: readPluginSdkSurfaceBudgetEnv(
       "OPENCLAW_PLUGIN_SDK_MAX_PUBLIC_FUNCTION_EXPORTS",
-      5376,
+      // +2: materializeRequesterScopedMcpToolsForHarnessRun (agent-harness-runtime + compat mirror).
+      5378,
       env,
     ),
     publicDeprecatedExports: readPluginSdkSurfaceBudgetEnv(
