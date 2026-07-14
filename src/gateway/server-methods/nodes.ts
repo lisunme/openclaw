@@ -1758,3 +1758,4 @@ function buildNodeCommandRejectionHint(
   }
   return `node command not allowed: ${reason}`;
 }
+/* oxlint-disable max-lines -- TODO: split this grandfathered oversized file. */

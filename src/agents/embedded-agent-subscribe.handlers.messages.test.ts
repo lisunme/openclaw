@@ -1897,3 +1897,4 @@ describe("handleMessageEnd", () => {
     expect(event?.data?.replace).toBe(true);
   });
 });
+/* oxlint-disable max-lines -- TODO: split this grandfathered oversized file. */
